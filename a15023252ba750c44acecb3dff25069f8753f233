@@ -1,0 +1,25 @@
+internal/panel/app.js
+  be514f13253a894c 1886-1888,1913-1915,1920
+internal/panel/frontend_test.go
+  be514f13253a894c 536-538,554,556-557
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.20",
+  "base_commit_sha": "a15023252ba750c44acecb3dff25069f8753f233",
+  "prompts": {
+    "be514f13253a894c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "27ef2d92-5a65-47b5-816f-6358e6aefbdf",
+        "model": "deepseek/deepseek-v4.1-flash"
+      },
+      "human_author": "TsinHzl <tsinhzl@icloud.com>",
+      "messages": [],
+      "total_additions": 13,
+      "total_deletions": 4,
+      "accepted_lines": 13,
+      "overriden_lines": 0
+    }
+  }
+}
