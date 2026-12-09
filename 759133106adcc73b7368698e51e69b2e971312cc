@@ -1,0 +1,39 @@
+internal/server/videos_probe.go
+  1dc3e3f58f484605 8,41,43,68,70
+internal/panel/app.js
+  1dc3e3f58f484605 984-985,987-992,2608-2611,2614-2615
+internal/server/three_d.go
+  1dc3e3f58f484605 573-578,638
+internal/server/videos.go
+  1dc3e3f58f484605 1012-1019
+cmd/server/api_keys_config_test.go
+  1dc3e3f58f484605 42
+README.md
+  1dc3e3f58f484605 569
+internal/server/probe.go
+  1dc3e3f58f484605 159-162,172-180
+cmd/server/config.go
+  1dc3e3f58f484605 1975-1977,1993-1996
+internal/server/subkey_test.go
+  1dc3e3f58f484605 6,22,231-296
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.20",
+  "base_commit_sha": "759133106adcc73b7368698e51e69b2e971312cc",
+  "prompts": {
+    "1dc3e3f58f484605": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7e342ea2-83ae-4149-84ed-c3ee9f0e5a63",
+        "model": "glm-5.4"
+      },
+      "human_author": "TsinHzl <tsinhzl@icloud.com>",
+      "messages": [],
+      "total_additions": 128,
+      "total_deletions": 16,
+      "accepted_lines": 124,
+      "overriden_lines": 0
+    }
+  }
+}
