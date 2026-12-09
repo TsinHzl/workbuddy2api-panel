@@ -1,0 +1,81 @@
+internal/server/images.go
+  1dc3e3f58f484605 136,268
+internal/server/messages.go
+  1dc3e3f58f484605 30-32,58-59
+internal/pool/nopick.go
+  1dc3e3f58f484605 34-35,40,46-48
+internal/httpauth/httpauth.go
+  1dc3e3f58f484605 39-58
+internal/server/handler.go
+  1dc3e3f58f484605 380-381,392,395,459-460,462-473,1646-1650,1959-1961,1989,2121
+internal/server/searchtool.go
+  1dc3e3f58f484605 301,352
+cmd/server/config_example_test.go
+  1dc3e3f58f484605 105-109
+cmd/server/main.go
+  1dc3e3f58f484605 466,1076-1094,1170
+internal/server/subkey.go
+  1dc3e3f58f484605 1-72
+internal/httpauth/equal_test.go
+  1dc3e3f58f484605 1-42
+internal/panel/task_frontend_test.go
+  1dc3e3f58f484605 60-61
+internal/server/subkey_test.go
+  1dc3e3f58f484605 1-228
+internal/livecfg/livecfg.go
+  1dc3e3f58f484605 21,78-84
+internal/panel/frontend_test.go
+  1dc3e3f58f484605 2595
+internal/server/audio.go
+  1dc3e3f58f484605 144,263
+internal/server/embeddings.go
+  1dc3e3f58f484605 182
+internal/panel/subkeys_frontend_test.go
+  1dc3e3f58f484605 1-96
+internal/pool/pick.go
+  1dc3e3f58f484605 19,26,33,40,43-47,53-54,72-74,99,380,386,392-393
+internal/server/videos.go
+  1dc3e3f58f484605 486
+config.example.json
+  1dc3e3f58f484605 4-5
+internal/pool/pick_scope_test.go
+  1dc3e3f58f484605 1-61
+internal/server/fetch.go
+  1dc3e3f58f484605 133
+internal/panel/app.js
+  1dc3e3f58f484605 2372-2375,2381-2388,2490-2491,2587-2667,6682,6878-6879,7009
+README.md
+  1dc3e3f58f484605 569
+cmd/server/config.go
+  1dc3e3f58f484605 26-32,40-43,1795-1797,1974-2014
+internal/server/three_d.go
+  1dc3e3f58f484605 282
+cmd/server/api_keys_config_test.go
+  1dc3e3f58f484605 1-94
+internal/panel/index.html
+  1dc3e3f58f484605 449-450,1972-1986,2784
+internal/server/search.go
+  1dc3e3f58f484605 265
+internal/pool/nopick_test.go
+  1dc3e3f58f484605 28,35,45,48-51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.20",
+  "base_commit_sha": "2d0830c9ffc42cac1e5bb9c4cb82cce3fe86d448",
+  "prompts": {
+    "1dc3e3f58f484605": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7e342ea2-83ae-4149-84ed-c3ee9f0e5a63",
+        "model": "glm-5.4"
+      },
+      "human_author": "TsinHzl <tsinhzl@icloud.com>",
+      "messages": [],
+      "total_additions": 910,
+      "total_deletions": 38,
+      "accepted_lines": 907,
+      "overriden_lines": 0
+    }
+  }
+}
