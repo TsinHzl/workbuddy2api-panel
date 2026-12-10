@@ -1,0 +1,23 @@
+internal/panel/request_geo.go
+  fc4c854cf036e11c 67
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.20",
+  "base_commit_sha": "04a3c46232fab498cbe2c6beb3a149656bacf71c",
+  "prompts": {
+    "fc4c854cf036e11c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4f69fe7e-ef56-41ab-8e28-ec2c6a1df8b5",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "TsinHzl <tsinhzl@icloud.com>",
+      "messages": [],
+      "total_additions": 1,
+      "total_deletions": 1,
+      "accepted_lines": 1,
+      "overriden_lines": 0
+    }
+  }
+}
