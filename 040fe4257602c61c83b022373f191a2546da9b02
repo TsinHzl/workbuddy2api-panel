@@ -1,0 +1,41 @@
+.github/workflows/binaries.yml
+  fc4c854cf036e11c 57-58
+internal/panel/events_view_test.go
+  fc4c854cf036e11c 33-36,50,104-121
+internal/panel/geodata/README.md
+  fc4c854cf036e11c 1-20
+go.mod
+  fc4c854cf036e11c 7
+internal/panel/app.js
+  fc4c854cf036e11c 6226-6227
+internal/panel/geodata/ip2region.LICENSE
+  fc4c854cf036e11c 1-225
+Dockerfile
+  fc4c854cf036e11c 33
+internal/panel/request_geo.go
+  fc4c854cf036e11c 1-118
+internal/panel/panel.go
+  fc4c854cf036e11c 694
+internal/panel/request_geo_test.go
+  fc4c854cf036e11c 1-190
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.20",
+  "base_commit_sha": "040fe4257602c61c83b022373f191a2546da9b02",
+  "prompts": {
+    "fc4c854cf036e11c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4f69fe7e-ef56-41ab-8e28-ec2c6a1df8b5",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "TsinHzl <tsinhzl@icloud.com>",
+      "messages": [],
+      "total_additions": 585,
+      "total_deletions": 9,
+      "accepted_lines": 583,
+      "overriden_lines": 0
+    }
+  }
+}
